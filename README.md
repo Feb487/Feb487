@@ -10,10 +10,10 @@ I am currently deepening my academic studies while expanding my skills in **Linu
 
 ### 🛠️ Tech Stack
 
-**Languages & Frameworks**
+**Languages & Scripting**
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,cpp,c,php,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,php,js,html,css,bash" />
 </a>
 
 **Databases**
@@ -22,10 +22,10 @@ I am currently deepening my academic studies while expanding my skills in **Linu
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mariadb" />
 </a>
 
-**Mobile, DevOps & Tools**
+**DevOps, Tools & Embedded**
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,podman,linux,cmake,android" />
+  <img src="https://skillicons.dev/icons?i=git,docker,linux,cmake,maven,gradle,raspberrypi,arduino" />
 </a>
 
 * **Other Skills:** JSP, Portainer, Cisco Packet Tracer.
@@ -53,10 +53,11 @@ I developed a **Python** and **SQL** application to manage an industrial shredde
 
 * 🚀 **Hack the Code Challenge Teen:** Participant in the international team coding competition (Reply Code Challenge), edition promoted by **Sannio Valley**.
 * 🏆 **NASA International Space Apps Challenge 2024:** Participant in the Naples hackathon.
+* 🏠 **Home Server:** Configured and deployed a personal home server using **Raspberry Pi**.
+* 🎵 **Arduino Music Player:** Designed and built a small music player prototype using **Arduino**.
 * 🎮 [**Brain on Fire**](https://github.com/Feb487/theBrainonFire_project): Team Coordinator for the development of a **C++** video game.
 * 🕵️ **Computer Forensics:** Coordinator of a successful school project in digital forensics.
 * 🌐 **Networking:** Design and setup of a fully functional physical LAN.
-* ✍️ **Zainet:** Author of an article for the "La Giusta Frequenza" project.
 
 ---
 
