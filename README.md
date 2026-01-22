@@ -63,7 +63,7 @@ I developed a **Python** and **SQL** application to manage an industrial shredde
 
 ### 📜 Certifications
 
-* **Cisco:** CCNAv7, CyberOps Associate (Ongoing), DevNet Associate (Ongoing).
+* **Cisco:** CCNAv7, CyberOps Associate, DevNet Associate.
 * **Linux:** LPI-101 (Ongoing).
 * **Languages:** Cambridge English B1.
 
