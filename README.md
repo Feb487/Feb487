@@ -19,13 +19,13 @@ I am currently deepening my academic studies while expanding my skills in **Linu
 **Databases**
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=postgres,mariadb,mysql" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mariadb" />
 </a>
 
 **Mobile, DevOps & Tools**
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=android,git,github,docker,postman,linux,cmake" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,podman,linux,cmake,android" />
 </a>
 
 * **Other Skills:** JSP, Portainer, Cisco Packet Tracer.
@@ -38,7 +38,7 @@ I am currently deepening my academic studies while expanding my skills in **Linu
 * **University of Salerno (UNISA)**
   * Bachelor's Degree in Computer Science (Ongoing)
 * **G.B.B. Lucarelli Institute**
-  * High School Diploma in Computer Science 
+  * High School Diploma in Computer Science
 
 ---
 
